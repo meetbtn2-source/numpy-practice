@@ -1,6 +1,6 @@
 
-
 ## Topics Covered
+
 - Arrays
 - Shape and dtype
 - Indexing and slicing
@@ -14,3 +14,8 @@
 - Normal distribution
 - Z-score
 - Hypothesis testing
+- Reshape
+- Zeros and ones
+- Random numbers
+- Broadcasting
+- Matrix multiplication
